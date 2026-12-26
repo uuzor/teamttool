@@ -1,0 +1,290 @@
+<html lang="en" class="cue-cur" data-cur="arrow"><script src="chrome-extension://oljchdcgmibnjbbopolafbjncfhdacjb/inpage.js"></script><head>
+<meta name="agent:instructions" content="Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."><meta name="agent:endpoint" content="https://www.cuedesign.space/.well-known/search?q={query}"><meta name="agent:method" content="GET"><meta name="agent:documentation" content="https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"><script src="/live/backend.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cue — live preview</title>
+<!-- React for every compiled preview (src/lib/liveCompile.js, REACT): fetched alongside the component's module
+     instead of after it, which was most of the wait before a preview appeared -->
+<link rel="preconnect" href="https://esm.sh" crossorigin="">
+<link rel="modulepreload" href="https://esm.sh/react@18.3.1" crossorigin="">
+<link rel="modulepreload" href="https://esm.sh/react@18.3.1/jsx-runtime" crossorigin="">
+<link rel="modulepreload" href="https://esm.sh/react-dom@18.3.1/client" crossorigin="">
+<link rel="modulepreload" href="https://esm.sh/react@18.3.1/es2022/react.mjs" crossorigin="">
+<link rel="modulepreload" href="https://esm.sh/react@18.3.1/es2022/jsx-runtime.mjs" crossorigin="">
+<link rel="modulepreload" href="https://esm.sh/react-dom@18.3.1/es2022/client.mjs" crossorigin="">
+<link rel="modulepreload" href="https://esm.sh/react-dom@18.3.1/es2022/react-dom.mjs" crossorigin="">
+<link rel="modulepreload" href="https://esm.sh/scheduler@0.23.2/es2022/scheduler.mjs" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; font-family: Inter, system-ui, sans-serif; background: #f3f3f2; }
+  #root { min-height: 100vh; display: grid; place-items: center; padding: 24px; box-sizing: border-box; }
+  /* on a phone the component is the screen: it starts at the top and runs nearly edge to edge, as an app does,
+     instead of floating small in the middle of a padded page */
+  @media (max-width: 520px) { #root { place-items: start center; padding: 12px 10px 28px; } }
+  .cue-run-error { font: 500 13px Inter, sans-serif; color: #8a8984; }
+  /* a component that is a whole page (it fills the screen's height with its own background) gets the whole page,
+     as on its video, instead of shrinking to its content in the middle of this one */
+  #root.cue-full { display: block; padding: 0; }
+  #root.cue-full > :first-child { width: 100%; box-sizing: border-box; }
+</style>
+<link id="tm-inter" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;display=swap"></head>
+<body>
+<div id="root"><div class="tm"><style>/* kit-shield: undo Tailwind preflight inside the component (Kit) */
+:where(.tm) { line-height: normal; color: CanvasText; tab-size: 8; font-feature-settings: normal; font-variation-settings: normal; -webkit-text-size-adjust: auto; -webkit-tap-highlight-color: initial; }
+:where(.tm) :where(*), :where(.tm) :where(*)::before, :where(.tm) :where(*)::after { box-sizing: revert; margin: revert; padding: revert; border-width: revert; border-style: revert; border-color: revert; outline-color: revert; }
+:where(.tm) :where(ol, ul, menu) { list-style: revert; }
+:where(.tm) :where(h1, h2, h3, h4, h5, h6) { font-size: revert; font-weight: revert; }
+:where(.tm) :where(a) { color: revert; text-decoration: revert; }
+:where(.tm) :where(b, strong) { font-weight: revert; }
+:where(.tm) :where(small, sub, sup) { font-size: revert; }
+:where(.tm) :where(code, kbd, samp, pre) { font-family: revert; font-size: revert; font-feature-settings: revert; font-variation-settings: revert; }
+:where(.tm) :where(img, svg, video, canvas, audio, iframe, embed, object) { display: revert; vertical-align: revert; }
+:where(.tm) :where(img, video) { max-width: revert; height: revert; }
+:where(.tm) :where(button, input, select, optgroup, textarea) { font: revert; letter-spacing: revert; color: revert; border-radius: revert; background-color: revert; opacity: revert; }
+:where(.tm) :where(button, input[type="button"], input[type="reset"], input[type="submit"]) { appearance: revert; }
+:where(.tm) :where(textarea) { resize: revert; }
+:where(.tm) :where(table) { text-indent: revert; border-color: revert; border-collapse: revert; }
+:where(.tm) :where(summary) { display: revert; }
+:where(.tm) ::placeholder { color: revert; opacity: revert; }
+
+.tm{--bg:#ffffff;--ink:#18181a;--txt:#55555b;--mute:#9a9a9f;--faint:#c9c9cc;--line:#eeeeec;--soft:#f6f6f4;--hov:#fafaf9;--sel:#f3f5fe;--acc:#3d50e8;--danger:#c93a3a;
+  container-type:inline-size;position:relative;width:min(1120px,100%);background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:24px 24px 18px;
+  font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--ink);-webkit-font-smoothing:antialiased;box-sizing:border-box;text-align:left}
+.tm.dark{--bg:#121214;--ink:#f2f2f3;--txt:#b4b4ba;--mute:#7a7a81;--faint:#47474d;--line:#232327;--soft:#1b1b1f;--hov:#17171a;--sel:#181c30;--acc:#8293ff;--danger:#ff6b6b}
+.tm *,.tm *::before,.tm *::after{box-sizing:border-box}
+.tm button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.tm button:focus-visible,.tm input:focus-visible,.tm select:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.tm .head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.tm h2{margin:0;font:400 30px/1.1 Inter,system-ui,sans-serif;letter-spacing:-0.03em;color:var(--ink)}
+.tm .sub{margin-top:10px;height:18px;display:flex;align-items:center;gap:14px;color:var(--mute);font-size:12.5px;white-space:nowrap}
+.tm .sub b{font-weight:500;color:var(--ink)}
+.tm .sub button{color:var(--txt);font-size:12.5px}
+.tm .sub button:hover{color:var(--ink)}
+.tm .sub button.danger:hover{color:var(--danger)}
+.tm .sub .sep{width:1px;height:12px;background:var(--line)}
+.tm .tools{display:flex;align-items:center;gap:8px}
+.tm .search{display:flex;align-items:center;gap:8px;height:36px;width:230px;padding:0 12px;border-radius:10px;background:var(--soft);color:var(--mute)}
+.tm .search input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:400 13px Inter,system-ui,sans-serif;color:var(--ink)}
+.tm .search input::placeholder{color:var(--mute)}
+.tm .ghost{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 12px;border-radius:10px;color:var(--txt);transition:background .15s,color .15s}
+.tm .ghost:hover,.tm .ghost[aria-expanded="true"]{background:var(--soft);color:var(--ink)}
+.tm .ghost .n{color:var(--acc)}
+.tm .primary{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 14px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:500;transition:opacity .15s}
+.tm .primary:hover{opacity:.86}
+.tm .pop{position:absolute;z-index:5;min-width:170px;padding:6px;border-radius:12px;background:var(--bg);border:1px solid var(--line);box-shadow:0 10px 30px -12px rgba(0,0,0,.18)}
+.tm .pop button{display:flex;align-items:center;gap:9px;width:100%;height:32px;padding:0 10px;border-radius:8px;color:var(--txt);text-align:left}
+.tm .pop button:hover{background:var(--soft);color:var(--ink)}
+.tm .pop button[aria-checked="true"]{color:var(--ink)}
+.tm .pop button[aria-checked="true"]::after{content:'';margin-left:auto;width:6px;height:6px;border-radius:50%;background:var(--acc)}
+.tm .tm-table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed}
+.tm th{height:38px;padding:0 10px;text-align:left;font:500 12px Inter,system-ui,sans-serif;color:var(--mute);background:var(--soft);white-space:nowrap}
+.tm th:first-child{border-radius:10px 0 0 10px}.tm th:last-child{border-radius:0 10px 10px 0}
+.tm th .sort{display:inline-flex;align-items:center;gap:5px;color:var(--mute);font:500 12px Inter,system-ui,sans-serif}
+.tm th .sort:hover,.tm th .sort.on{color:var(--ink)}
+.tm th .sort svg{transition:transform .2s;opacity:.55}
+.tm th .sort.on svg{opacity:1}
+.tm th .sort.desc svg{transform:rotate(180deg)}
+.tm td{height:52px;padding:0 10px;border-bottom:1px solid var(--line);color:var(--txt);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background .15s}
+.tm tr.row{position:relative}
+.tm tr.row:hover td{background:var(--hov)}
+.tm tr.row.on td{background:var(--sel)}
+.tm tr.row.out td{opacity:0;height:0;border-color:transparent;transition:opacity .22s,height .3s .1s,border-color .3s}
+.tm tr.row.new td{animation:tm-in .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes tm-in{from{opacity:0;background:var(--sel)}to{opacity:1}}
+.tm .ck{width:16px;height:16px;border-radius:5px;border:1.5px solid var(--faint);display:grid;place-items:center;transition:background .15s,border-color .15s;cursor:pointer}
+.tm .ck svg{opacity:0;transform:scale(.6);transition:opacity .15s,transform .2s cubic-bezier(.3,1.6,.6,1)}
+.tm .ck.on,.tm .ck.some{background:var(--ink);border-color:var(--ink)}
+.tm .ck.on svg,.tm .ck.some svg{opacity:1;transform:none;color:var(--bg)}
+.tm .who{display:flex;align-items:center;gap:10px;min-width:0;color:var(--ink);font-weight:500}
+.tm .who span{overflow:hidden;text-overflow:ellipsis}
+.tm .ava{flex:none;width:28px;height:28px;border-radius:50%;object-fit:cover;background:var(--soft);display:grid;place-items:center;font:500 10.5px Inter,system-ui,sans-serif;color:#fff}
+.tm .st{display:inline-flex;align-items:center;gap:7px;color:var(--ink)}
+.tm .st i{width:6px;height:6px;border-radius:50%;flex:none}
+.tm .num{font-variant-numeric:tabular-nums}
+.tm .acts{display:flex;justify-content:flex-end;gap:2px;opacity:0;transition:opacity .15s}
+.tm tr.row:hover .acts,.tm tr.row:focus-within .acts,.tm tr.row.editing .acts{opacity:1}
+@media (hover:none){.tm .acts{opacity:1}}
+.tm .act{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 9px;border-radius:8px;color:var(--txt);font-size:12.5px}
+.tm .act:hover{background:var(--soft);color:var(--ink)}
+.tm .act.del:hover{color:var(--danger)}
+.tm .act.save{color:var(--acc)}
+.tm .pick{position:relative;display:inline-flex}
+/* a picker's menu must sit above the rows below it: its cell lets it out, and the row being edited sits on top */
+.tm td:has(.pick){overflow:visible}
+.tm tr.row.editing,.tm tr.addrow{position:relative;z-index:6}
+.tm .foot{position:relative;z-index:6}
+.tm .pick-btn{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 8px 0 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:400 13px Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums;transition:border-color .15s}
+.tm .pick-btn:hover,.tm .pick-btn[aria-expanded="true"]{border-color:var(--faint)}
+.tm .pick-btn svg{color:var(--mute);transition:transform .2s}
+.tm .pick-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.tm .pick-pop{display:block;top:calc(100% + 6px);left:0;min-width:max(100%,120px)}
+.tm .pick-pop.up{top:auto;bottom:calc(100% + 6px)}
+.tm .pop button.hi{background:var(--soft);color:var(--ink)}
+.tm .addrow td{background:var(--sel);border-bottom-color:transparent}
+.tm .addrow input{width:100%;height:32px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:400 13px Inter,system-ui,sans-serif;outline:0}
+.tm .addrow input:focus{border-color:var(--acc)}
+.tm .addrow .err{color:var(--danger);font-size:12px;margin-left:8px}
+.tm .empty td{height:120px;text-align:center;color:var(--mute);white-space:normal}
+.tm .foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;color:var(--mute);font-size:12.5px;flex-wrap:wrap}
+.tm .per{display:flex;align-items:center;gap:8px}
+.tm .pages{display:flex;align-items:center;gap:2px}
+.tm .pages button{min-width:28px;height:28px;padding:0 6px;border-radius:8px;color:var(--txt);font-variant-numeric:tabular-nums}
+.tm .pages button:hover{background:var(--soft);color:var(--ink)}
+.tm .pages button[aria-current="page"]{background:var(--ink);color:var(--bg)}
+.tm .pages button:disabled{opacity:.35;cursor:default;background:none}
+.tm .pages .gap{width:20px;text-align:center}
+.tm .col-email{width:24%}.tm .col-status{width:13%}.tm .col-role{width:14%}.tm .col-last{width:14%}.tm .col-act{width:150px}.tm .col-ck{width:44px}
+@container (max-width: 900px){.tm .col-email,.tm .c-email{display:none}}
+@container (max-width: 680px){.tm .col-last,.tm .c-last{display:none}.tm .search{width:160px}.tm h2{font-size:24px}.tm .col-act{width:96px}.tm .act span{display:none}}
+@container (max-width: 520px){.tm{padding:18px 14px 14px}.tm .col-role,.tm .c-role{display:none}.tm .tools{width:100%}.tm .search{flex:1;width:auto;min-width:0}
+  .tm .lbl{display:none}.tm .ghost,.tm .primary{padding:0 11px}.tm .col-ck{width:36px}.tm .col-status{width:84px}.tm .col-act{width:70px}.tm .act{padding:0 6px}
+  .tm th:last-child span{display:none}.tm td,.tm th{padding:0 6px}}
+@media (prefers-reduced-motion: reduce){.tm *{transition:none!important;animation:none!important}}
+</style><div class="head"><div><h2>Team members</h2><div class="sub" aria-live="polite"><span><span class="num">23</span> members</span></div></div><div class="tools"><label class="search"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-3.5-3.5"></path></svg><input placeholder="Search members" aria-label="Search members" value=""></label><span style="position: relative;"><button type="button" class="ghost" aria-haspopup="menu" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"></path></svg><span class="lbl">Filter</span></button></span><button type="button" class="primary" aria-label="Add member"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg><span class="lbl">Add member</span></button></div></div><table class="tm-table"><colgroup><col class="col-ck"><col><col class="col-email"><col class="col-status"><col class="col-role"><col class="col-last"><col class="col-act"></colgroup><thead><tr><th><span class="ck" role="checkbox" aria-checked="false" aria-label="Select this page" tabindex="0"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></th><th aria-sort="ascending"><button type="button" class="sort on" aria-label="Sort by Name">Name<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></button></th><th class="c-email">Email</th><th aria-sort="none"><button type="button" class="sort" aria-label="Sort by Status">Status<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></button></th><th class="c-role" aria-sort="none"><button type="button" class="sort" aria-label="Sort by Role">Role<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></button></th><th class="c-last" aria-sort="none"><button type="button" class="sort" aria-label="Sort by Last active">Last active<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></button></th><th style="text-align: right;"><span style="padding-right: 8px;">Actions</span></th></tr></thead><tbody><tr data-id="m11" class="row"><td><span class="ck" role="checkbox" aria-checked="false" aria-label="Select Aarav Mehta" tabindex="0"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></td><td><div class="who"><img class="ava" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=96&amp;h=96&amp;fit=crop&amp;crop=faces&amp;q=70" alt="" loading="lazy" decoding="async"><span>Aarav Mehta</span></div></td><td class="c-email">aarav@wayform.com</td><td><span class="st active"><i style="background: rgb(31, 157, 85);"></i>Active</span></td><td class="c-role">Admin</td><td class="c-last num">2 min ago</td><td><div class="acts"><button type="button" class="act" aria-label="Edit Aarav Mehta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4zM13.5 6.5l4 4"></path></svg><span>Edit</span></button><button type="button" class="act del" aria-label="Delete Aarav Mehta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg><span>Delete</span></button></div></td></tr><tr data-id="m1" class="row"><td><span class="ck" role="checkbox" aria-checked="false" aria-label="Select Anita Patel" tabindex="0"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></td><td><div class="who"><img class="ava" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=96&amp;h=96&amp;fit=crop&amp;crop=faces&amp;q=70" alt="" loading="lazy" decoding="async"><span>Anita Patel</span></div></td><td class="c-email">anita@wayform.com</td><td><span class="st offline"><i style="background: rgb(209, 67, 67);"></i>Offline</span></td><td class="c-role">Member</td><td class="c-last num">10 days ago</td><td><div class="acts"><button type="button" class="act" aria-label="Edit Anita Patel"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4zM13.5 6.5l4 4"></path></svg><span>Edit</span></button><button type="button" class="act del" aria-label="Delete Anita Patel"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg><span>Delete</span></button></div></td></tr><tr data-id="m2" class="row"><td><span class="ck" role="checkbox" aria-checked="false" aria-label="Select Chloe Dubois" tabindex="0"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></td><td><div class="who"><img class="ava" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=96&amp;h=96&amp;fit=crop&amp;crop=faces&amp;q=70" alt="" loading="lazy" decoding="async"><span>Chloe Dubois</span></div></td><td class="c-email">chloe@wayform.com</td><td><span class="st active"><i style="background: rgb(31, 157, 85);"></i>Active</span></td><td class="c-role">Owner</td><td class="c-last num">4 min ago</td><td><div class="acts"><button type="button" class="act" aria-label="Edit Chloe Dubois"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4zM13.5 6.5l4 4"></path></svg><span>Edit</span></button><button type="button" class="act del" aria-label="Delete Chloe Dubois"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg><span>Delete</span></button></div></td></tr><tr data-id="m23" class="row"><td><span class="ck" role="checkbox" aria-checked="false" aria-label="Select Daniel Park" tabindex="0"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></td><td><div class="who"><span class="ava" aria-hidden="true" style="background: rgb(190, 152, 96);">DP</span><span>Daniel Park</span></div></td><td class="c-email">daniel@wayform.com</td><td><span class="st active"><i style="background: rgb(31, 157, 85);"></i>Active</span></td><td class="c-role">Member</td><td class="c-last num">37 min ago</td><td><div class="acts"><button type="button" class="act" aria-label="Edit Daniel Park"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4zM13.5 6.5l4 4"></path></svg><span>Edit</span></button><button type="button" class="act del" aria-label="Delete Daniel Park"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg><span>Delete</span></button></div></td></tr><tr data-id="m3" class="row"><td><span class="ck" role="checkbox" aria-checked="false" aria-label="Select David Chen" tabindex="0"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></td><td><div class="who"><img class="ava" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=96&amp;h=96&amp;fit=crop&amp;crop=faces&amp;q=70" alt="" loading="lazy" decoding="async"><span>David Chen</span></div></td><td class="c-email">david@wayform.com</td><td><span class="st active"><i style="background: rgb(31, 157, 85);"></i>Active</span></td><td class="c-role">Member</td><td class="c-last num">12 min ago</td><td><div class="acts"><button type="button" class="act" aria-label="Edit David Chen"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4zM13.5 6.5l4 4"></path></svg><span>Edit</span></button><button type="button" class="act del" aria-label="Delete David Chen"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg><span>Delete</span></button></div></td></tr><tr data-id="m22" class="row"><td><span class="ck" role="checkbox" aria-checked="false" aria-label="Select Emma Novak" tabindex="0"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></td><td><div class="who"><span class="ava" aria-hidden="true" style="background: rgb(149, 96, 190);">EN</span><span>Emma Novak</span></div></td><td class="c-email">emma@wayform.com</td><td><span class="st offline"><i style="background: rgb(209, 67, 67);"></i>Offline</span></td><td class="c-role">Member</td><td class="c-last num">7 days ago</td><td><div class="acts"><button type="button" class="act" aria-label="Edit Emma Novak"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4zM13.5 6.5l4 4"></path></svg><span>Edit</span></button><button type="button" class="act del" aria-label="Delete Emma Novak"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg><span>Delete</span></button></div></td></tr><tr data-id="m19" class="row"><td><span class="ck" role="checkbox" aria-checked="false" aria-label="Select Ethan Brooks" tabindex="0"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></td><td><div class="who"><span class="ava" aria-hidden="true" style="background: rgb(190, 173, 96);">EB</span><span>Ethan Brooks</span></div></td><td class="c-email">ethan@wayform.com</td><td><span class="st active"><i style="background: rgb(31, 157, 85);"></i>Active</span></td><td class="c-role">Viewer</td><td class="c-last num">19 min ago</td><td><div class="acts"><button type="button" class="act" aria-label="Edit Ethan Brooks"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4zM13.5 6.5l4 4"></path></svg><span>Edit</span></button><button type="button" class="act del" aria-label="Delete Ethan Brooks"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg><span>Delete</span></button></div></td></tr><tr data-id="m16" class="row"><td><span class="ck" role="checkbox" aria-checked="false" aria-label="Select Grace Okafor" tabindex="0"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span></td><td><div class="who"><span class="ava" aria-hidden="true" style="background: rgb(96, 190, 176);">GO</span><span>Grace Okafor</span></div></td><td class="c-email">grace@wayform.com</td><td><span class="st active"><i style="background: rgb(31, 157, 85);"></i>Active</span></td><td class="c-role">Member</td><td class="c-last num">27 min ago</td><td><div class="acts"><button type="button" class="act" aria-label="Edit Grace Okafor"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4zM13.5 6.5l4 4"></path></svg><span>Edit</span></button><button type="button" class="act del" aria-label="Delete Grace Okafor"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg><span>Delete</span></button></div></td></tr></tbody></table><div class="foot"><div class="per">Show<span class="pick"><button type="button" class="pick-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="Rows per page: 8">8<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button></span>per page · <span class="num">1–8 of 23</span></div><nav class="pages" aria-label="Pages"><button type="button" disabled="" aria-label="Previous page"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button><button type="button" aria-current="page">1</button><button type="button">2</button><button type="button">3</button><button type="button" aria-label="Next page"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></button></nav></div></div></div>
+<script>
+  /* inspect guard, as on the site (src/lib/inspectGuard.js): no right-click menu, no quick DevTools / view-source keys;
+     text fields keep their menu; off on localhost, for anyone with localStorage 'cue-inspect' = '1', and for Cue+ members
+     (the page around the preview says so) */
+  (function () {
+    function skip() { try { if (window.parent !== window && window.parent.__cueInspectOk) return true; } catch (e) { /* another site's page */ } try { return /^(localhost|127\.0\.0\.1|.*\.local)$/.test(location.hostname) || localStorage.getItem('cue-inspect') === '1'; } catch (e) { return false; } }
+    addEventListener('contextmenu', function (e) { if (skip() || (e.target.closest && e.target.closest('input,textarea,select,[contenteditable]'))) return; e.preventDefault(); }, true);
+    addEventListener('keydown', function (e) {
+      if (skip()) return;
+      var k = (e.key || '').toLowerCase(), mod = e.ctrlKey || e.metaKey;
+      if (k === 'f12' || (mod && e.shiftKey && 'ijc'.indexOf(k) > -1 && k) || (e.metaKey && e.altKey && 'ijcu'.indexOf(k) > -1 && k) || (mod && !e.shiftKey && k === 'u')) { e.preventDefault(); e.stopPropagation(); }
+    }, true);
+  })();
+</script>
+<!--
+  The live page for components published from Admin (Live preview → Build → Publish). It runs the component's
+  compiled module from the "live" storage bucket: ?id=<library id>&v=<publish version>. Admin's own preview passes
+  ?src=<blob url> to run a build before it is published. React and any other package come from esm.sh.
+-->
+<script type="module">
+  const q = new URLSearchParams(location.search)
+  const id = q.get('id'), v = q.get('v') || '', blob = q.get('src')
+  const src = blob && blob.startsWith('blob:') ? blob
+    : /^[a-z0-9_-]+$/i.test(id || '') ? `${(window.CUE_STORAGE || 'https://rkinvrdjbmoozjzmqshn.supabase.co/storage/v1/object/public')}/live/${id}.js?v=${encodeURIComponent(v)}` : null
+  const fail = (msg) => { const r = document.getElementById('root'); r.innerHTML = ''; const p = document.createElement('p'); p.className = 'cue-run-error'; p.textContent = msg; r.appendChild(p); window.__cueRunError = msg }
+  // whole-page components: once it renders (however long its packages take), one at least as tall as the screen
+  // takes the full width; checked again as it settles and on resize
+  const fit = () => {
+    const r = document.getElementById('root'), el = r.firstElementChild
+    if (!el || r.classList.contains('cue-full')) return
+    const mh = parseFloat(getComputedStyle(el).minHeight) || 0
+    if (mh >= innerHeight - 1 || el.getBoundingClientRect().height >= innerHeight - 1) r.classList.add('cue-full')
+  }
+  const watch = () => {
+    const mo = new MutationObserver(fit)
+    mo.observe(document.getElementById('root'), { childList: true, subtree: true })
+    addEventListener('resize', fit)
+    addEventListener('load', fit)
+  }
+  if (!src) fail('No component to run.')
+  else { watch(); import(src).catch((e) => fail('This preview could not start. ' + (e && e.message ? e.message : ''))) }
+</script>
+<!-- Added to every live preview by build-live.mjs: the blue pointer from the videos in place of the system cursor
+     (mouse and trackpad only), and a soft tick and ring on each click. The pointer is a real CSS cursor, drawn by the
+     system like any cursor, so it moves with the mouse however busy the page is (a pointer drawn by script runs on
+     the page's main thread, which the library page and its previews share, and trailed behind); a cursor image also
+     keeps its size on screen however much the preview is scaled down. Where the component asks for the hand (its
+     own cursor: pointer for links, buttons, anything clickable; grab for anything to drag) the pointer becomes a
+     blue hand; in text fields the system's text cursor stays. -->
+<style>
+  html.cue-cur[data-cur="arrow"], html.cue-cur[data-cur="arrow"] * {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 29.5 29.5'%3E%3Cdefs%3E%3Cfilter id='s' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeDropShadow dx='0' dy='1.6' stdDeviation='1.4' flood-color='%232554dc' flood-opacity='.45'/%3E%3C/filter%3E%3C/defs%3E%3Cpath filter='url(%23s)' d='M4.6 3.1c-.6-.3-1.3.3-1 1l6 16.4c.3.7 1.3.7 1.5 0l2.2-6.2c.1-.3.4-.6.7-.7l6.2-2.2c.7-.2.7-1.2 0-1.5z' fill='%233b6cf6' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") 4 3, auto !important;
+  }
+  html.cue-cur[data-cur="hand"], html.cue-cur[data-cur="hand"] * {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 24 24'%3E%3Cdefs%3E%3Cfilter id='s' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeDropShadow dx='0' dy='1.2' stdDeviation='1' flood-color='%232554dc' flood-opacity='.45'/%3E%3C/filter%3E%3C/defs%3E%3Cpath filter='url(%23s)' d='M7.6 4.3a1.6 1.6 0 0 1 3.2 0V9.6a1.4 1.4 0 0 1 2.8 0v.8a1.4 1.4 0 0 1 2.8 0v.8a1.3 1.3 0 0 1 2.6 0V15c0 3.6-2.6 6.5-6.2 6.5h-1.4c-2 0-3.3-.8-4.5-2.1L3.4 15.6a1.4 1.4 0 0 1 2.1-1.9l2.1 1.5z' fill='%233b6cf6' stroke='%23fff' stroke-width='1.3' stroke-linejoin='round'/%3E%3Cpath d='M10.8 9.8v3M13.6 10.6v2.6M16.4 11.4v2.2' stroke='%23fff' stroke-width='.9' stroke-linecap='round' fill='none'/%3E%3C/svg%3E") 9 3, pointer !important;
+  }
+  .cue-ring { position: fixed; z-index: 2147483646; pointer-events: none; width: 34px; height: 34px; border-radius: 50%; border: 2px solid #3b6cf6; animation: cuering .5s ease-out forwards; }
+  @keyframes cuering { from { opacity: .8; transform: scale(.3); } to { opacity: 0; transform: scale(1.4); } }
+</style>
+<script>
+(function () {
+  // tell the page around the frame when the component is actually on screen (not just when the frame has loaded,
+  // which comes before a module has fetched its packages and rendered), so a card keeps its video until then
+  if (window.parent !== window) {
+    const t0 = Date.now();
+    const shown = () => {
+      if (window.__cueRunError) return 'cue-live-failed';
+      const r = document.getElementById('root');
+      const el = r && r.firstElementChild;
+      return el && r.getBoundingClientRect().height > 20 && el.getBoundingClientRect().height > 8 ? 'cue-live-ready' : '';
+    };
+    const look = () => {
+      const s = shown();
+      // two frames after it renders, so the first paint is done before the card swaps to it
+      if (s) requestAnimationFrame(() => requestAnimationFrame(() => { try { window.parent.postMessage({ type: s }, location.origin) } catch {} }));
+      else if (Date.now() - t0 < 20000) setTimeout(look, 50);
+    };
+    look();
+  }
+  // In a library card (?card) the wheel belongs to the library page, never to the component: hand every wheel
+  // turn to the page around the frame (its smooth scroll, or a plain scroll) before the component can catch it,
+  // so a card never stops the page from scrolling. Clicks, drags and hovers still reach the component.
+  if (/[?&]card\b/.test(location.search)) {
+    // (and a card shows what fits, never a scrollbar)
+    document.documentElement.style.overflow = 'hidden';
+    addEventListener('wheel', (e) => {
+      e.preventDefault(); e.stopImmediatePropagation();
+      try {
+        const f = window.frameElement, P = window.parent;
+        const fwd = new P.WheelEvent('wheel', { deltaX: e.deltaX, deltaY: e.deltaY, deltaMode: e.deltaMode, bubbles: true, cancelable: true });
+        if (f && f.dispatchEvent(fwd)) P.scrollBy(e.deltaX, e.deltaY);
+      } catch {}
+    }, { capture: true, passive: false });
+  }
+  if (!matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  const root = document.documentElement;
+  root.classList.add('cue-cur');
+  root.dataset.cur = 'arrow';
+  // which cursor the component itself asks for here: read with ours lifted for a moment (only when the pointer
+  // crosses into a new element, never on every move); a hand for anything clickable or draggable, the system's own
+  // cursor in text fields and for resize and the like, the blue arrow everywhere else
+  let over = null;
+  addEventListener('pointerover', (e) => {
+    const el = e.target;
+    if (el === over || !(el instanceof Element)) return;
+    over = el;
+    delete root.dataset.cur;
+    const asked = getComputedStyle(el).cursor;
+    const editable = el.closest('input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),textarea,[contenteditable=""],[contenteditable=true]');
+    const next = /^(pointer|grab|grabbing)$/.test(asked) ? 'hand' : editable || !/^(auto|default)$/.test(asked) ? '' : 'arrow';
+    if (next) root.dataset.cur = next;
+  }, { capture: true, passive: true });
+
+  // a short, soft tick: a bright click on top of a low tap, made here so there is no file to load
+  let ctx = null;
+  const tick = () => {
+    try {
+      ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+      if (ctx.state === 'suspended') ctx.resume();
+      const t = ctx.currentTime, out = ctx.createGain();
+      out.gain.value = 0.16; out.connect(ctx.destination);
+      const hi = ctx.createOscillator(), hg = ctx.createGain();
+      hi.type = 'triangle'; hi.frequency.setValueAtTime(2400, t); hi.frequency.exponentialRampToValueAtTime(1200, t + 0.03);
+      hg.gain.setValueAtTime(0.0001, t); hg.gain.exponentialRampToValueAtTime(0.5, t + 0.002); hg.gain.exponentialRampToValueAtTime(0.0001, t + 0.045);
+      hi.connect(hg).connect(out); hi.start(t); hi.stop(t + 0.05);
+      const lo = ctx.createOscillator(), lg = ctx.createGain();
+      lo.type = 'sine'; lo.frequency.setValueAtTime(220, t); lo.frequency.exponentialRampToValueAtTime(110, t + 0.06);
+      lg.gain.setValueAtTime(0.0001, t); lg.gain.exponentialRampToValueAtTime(0.6, t + 0.003); lg.gain.exponentialRampToValueAtTime(0.0001, t + 0.07);
+      lo.connect(lg).connect(out); lo.start(t); lo.stop(t + 0.08);
+    } catch {}
+  };
+  // the ring on a click, sized by the inverse of the preview's scale so it reads the same on screen (measured only
+  // here, on a click, never while the pointer moves)
+  addEventListener('pointerdown', (e) => {
+    let scale = 1;
+    try { const f = window.frameElement; if (f) scale = Math.max(0.1, f.getBoundingClientRect().width / innerWidth) } catch {}
+    const r = document.createElement('span'), s = 34 / scale;
+    r.className = 'cue-ring'; r.style.width = r.style.height = s + 'px';
+    r.style.left = e.clientX - s / 2 + 'px'; r.style.top = e.clientY - s / 2 + 'px'; r.style.borderWidth = 2 / scale + 'px';
+    document.body.appendChild(r); setTimeout(() => r.remove(), 600);
+    tick();
+  }, true);
+})();
+</script>
+
+
+</body></html>
